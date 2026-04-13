@@ -24,8 +24,6 @@
 
 [Features](#what-it-does) · [Stack](#tech-stack) · [Run It](#getting-started)
 
----
-
 </div>
 
 ## Why I built this
