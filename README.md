@@ -1,4 +1,4 @@
-<div align="center">
+﻿<div align="center">
 
 ```
  ███████╗ █████╗ ███████╗██╗  ██╗██╗ ██████╗ ███╗   ██╗
@@ -28,33 +28,33 @@
 
 ## Why I built this
 
-Most e-commerce tutorials stop at the CRUD layer. I wanted to build something end-to-end — product catalog, image uploads, basket, checkout flow — and actually understand what a production Django e-commerce site looks like under the hood.
+Most e-commerce tutorials stop at the CRUD layer. I wanted to build something end-to-end - product catalog, image uploads, basket, checkout flow - and actually understand what a production Django e-commerce site looks like under the hood.
 
 Fashion Heaven is the result. A real working store where you can browse clothes, add items to a cart, and go through checkout. Built without any e-commerce framework so I could learn every piece myself.
 
 ## What it does
 
-**Product catalog** — browse clothing by category. Each product has photos, sizes, price, and a description.
+**Product catalog** - browse clothing by category. Each product has photos, sizes, price, and a description.
 
-**Product pages** — dedicated page per item with image gallery and size selector.
+**Product pages** - dedicated page per item with image gallery and size selector.
 
-**Cart** — add and remove items, quantities update live.
+**Cart** - add and remove items, quantities update live.
 
-**Checkout flow** — complete order placement with form validation.
+**Checkout flow** - complete order placement with form validation.
 
-**Admin panel** — Django admin for managing products, inventory, and orders.
+**Admin panel** - Django admin for managing products, inventory, and orders.
 
-**Image management** — product photos uploaded and served via Django with Pillow for processing.
+**Image management** - product photos uploaded and served via Django with Pillow for processing.
 
-**Collections** — curated product groupings with badges and featured sections.
+**Collections** - curated product groupings with badges and featured sections.
 
-**Wishlist** — save items for later.
+**Wishlist** - save items for later.
 
 ## Tech stack
 
 | Layer | What | Why I chose it |
 |-------|------|----------------|
-| Backend | Django 5 | Batteries-included — ORM, admin, auth, sessions |
+| Backend | Django 5 | Batteries-included - ORM, admin, auth, sessions |
 | Language | Python 3 | Clean, readable, great for data modeling |
 | Frontend | Django Templates | Server-rendered HTML, no SPA overhead |
 | Styling | Tailwind CSS | Fast and consistent UI without writing CSS from scratch |
@@ -118,7 +118,7 @@ python manage.py runserver
 
 Then open `http://127.0.0.1:8000`.
 
-**Admin panel:** `http://127.0.0.1:8000/admin` — create a superuser first:
+**Admin panel:** `http://127.0.0.1:8000/admin` - create a superuser first:
 ```bash
 python manage.py createsuperuser
 ```
